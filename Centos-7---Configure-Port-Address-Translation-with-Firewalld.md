@@ -1,3 +1,4 @@
+ifconfig
 
 firewall-cmd --get-zones
 
