@@ -1,6 +1,6 @@
 ## Bring interface up/down. 
-`nmcli con down "Wired connection 1"`
-`nmcli con up "Wired connection 1"`
+`nmcli con down "Wired connection 1"`<br>
+`nmcli con up "Wired connection 1"`<br>
 
 ## Edit a route.
 
