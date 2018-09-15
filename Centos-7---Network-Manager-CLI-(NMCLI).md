@@ -1,4 +1,8 @@
-# Edit a route.
+## Bring interface up/down. 
+`nmcli con down "Wired connection 1"`
+`nmcli con up "Wired connection 1"`
+
+## Edit a route.
 
 `[root@centos7 ~]# nmcli c show`<br>
 
@@ -7,7 +11,7 @@
 `nmcli> save persistent`<br>
 `nmcli> quit`<br>
 
-# Edit an interface IP address and gateway.
+## Edit an interface IP address and gateway.
 
 `[root@centos7 ~]# nmcli con mod "Wired connection 2" connection.autoconnect no`<br>
 `[root@centos7 ~]# nmcli con mod "Wired connection 2" ipv4.address 10.10.10.15/24`<br>
